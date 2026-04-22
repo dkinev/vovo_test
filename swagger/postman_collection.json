@@ -1,0 +1,78 @@
+{
+  "info": {
+    "name": "Test Vovo",
+    "description": null,
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Поиск по продуктам",
+      "request": {
+        "method": "get",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "http://localhost:8080/api/products?q=fuga&price_from=100&price_to=2000&category_id=3&in_stock=true&rating_from=4&sort=price_desc&page=1&per_page=20",
+          "protocol": "http",
+          "host": [
+            "localhost:8080"
+          ],
+          "path": [
+            "api",
+            "products"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "fuga"
+            },
+            {
+              "key": "price_from",
+              "value": "100"
+            },
+            {
+              "key": "price_to",
+              "value": "2000"
+            },
+            {
+              "key": "category_id",
+              "value": "3"
+            },
+            {
+              "key": "in_stock",
+              "value": "true"
+            },
+            {
+              "key": "rating_from",
+              "value": "4"
+            },
+            {
+              "key": "sort",
+              "value": "price_desc"
+            },
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "per_page",
+              "value": "20"
+            }
+          ],
+          "variable": []
+        }
+      }
+    }
+  ],
+  "variable": []
+}
