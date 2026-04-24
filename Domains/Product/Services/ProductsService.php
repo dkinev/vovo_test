@@ -19,11 +19,11 @@ class ProductsService
 
     public function search(ProductFilterDTO $filter): LengthAwarePaginator
     {
-//        $cacheKey = $this->buildCacheKey($filter);
-//
-//        return Cache::remember($cacheKey, 300, function () use ($filter) {
+        $cacheKey = $this->buildCacheKey($filter);
+
+        return Cache::remember($cacheKey, 300, function () use ($filter) {
             return $this->repository->search($filter);
-//        });
+        });
     }
 
     private function buildCacheKey(ProductFilterDTO $filter): string
